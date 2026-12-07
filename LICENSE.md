@@ -2,7 +2,7 @@
 
 **Version 1.0 – Entwurf zur juristischen Prüfung – Stand: 7. Dezember 2026**
 
-Copyright © 2026 [Günter Krause]. Alle Rechte vorbehalten.
+Copyright © 2026 Günter Krause. Alle Rechte vorbehalten.
 
 Offizielle Bezugsquelle: https://github.com/guentkrau/SpicaX-Pfeilwerk
 
@@ -121,7 +121,7 @@ Es gilt deutsches Recht. Zwingender Verbraucherschutz des Staates des gewöhnlic
 
 Soweit Bestimmungen unwirksam sind, gelten an ihrer Stelle die gesetzlichen Vorschriften. Die übrigen Bestimmungen bleiben nach Maßgabe des Gesetzes bestehen.
 
-Kontakt zur Lizenzierung, Meldung von Fehlern und Sicherheitsproblemen: [captainspica@posteo.de].
+Kontakt zur Lizenzierung, Meldung von Fehlern und Sicherheitsproblemen: captainspica@posteo.de.
 
 ---
 
