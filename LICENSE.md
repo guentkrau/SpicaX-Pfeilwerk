@@ -1,6 +1,6 @@
 # SpicaX Pfeilwerk – Freeware-Lizenz und Betreiberbedingungen
 
-**Version 1.0 – Entwurf zur juristischen Prüfung – Stand: 7. Dezember 2026**
+**Version 1.0 – Stand: 7. Dezember 2026**
 
 Copyright © 2026 Günter Krause. Alle Rechte vorbehalten.
 
